@@ -9,5 +9,5 @@
   "description": "EVENT: SEQUENCER & SONG \u2014 step sequencer, pattern timeline arranger, song file serializer (oaSongFile), notation rendering, and transport scheduler for multi-track composition.",
   "topic": "APK.audio/Gui/Display/Sequencer",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.Sequencer/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.Sequencer/index.html"
 }
