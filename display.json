@@ -1,13 +1,14 @@
 {
   "id": "Sequencer",
   "name": "Sequencer & Song",
-  "icon": "\ud83c\udfbc",
+  "icon": "🎼",
   "group": "Pipeline",
-  "subGroup": "01 \u00b7 Event",
+  "subGroup": "01 · Event",
   "kind": "web",
   "class": "execution",
-  "description": "EVENT: SEQUENCER & SONG \u2014 step sequencer, pattern timeline arranger, song file serializer (oaSongFile), notation rendering, and transport scheduler for multi-track composition.",
-  "topic": "APK.audio/Gui/Display/Sequencer",
+  "description": "EVENT: SEQUENCER & SONG — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The song file serializer runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Sequencer/oaSongFile.js).",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.Sequencer/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.Sequencer/index.html",
+  "entry": "index.html",
+  "tech": "web"
 }
