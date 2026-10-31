@@ -3,6 +3,6 @@
   "icon": "🎼",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "description": "EVENT: SEQUENCER & SONG — a pointer: this tile opens AUDIO.Sampler, the home of the step sequencer and song file (look for the sequencer panel). Nothing is built in this repo.",
-  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
+  "description": "EVENT: SEQUENCER & SONG — a pointer: this tile opens AUDIO.Sampler, the home of the step sequencer and song file (it opens on #/sequencer). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/sequencer"
 }
