@@ -1,14 +1,8 @@
 {
-  "id": "Sequencer",
   "name": "Sequencer & Song",
   "icon": "🎼",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: SEQUENCER & SONG — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The song file serializer runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Sequencer/oaSongFile.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.Sequencer/index.html",
-  "entry": "index.html",
-  "tech": "web"
+  "description": "EVENT: SEQUENCER & SONG — a pointer: this tile opens AUDIO.Sampler, the home of the step sequencer and song file (look for the sequencer panel). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
 }
