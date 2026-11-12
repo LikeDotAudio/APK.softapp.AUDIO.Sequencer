@@ -4,13 +4,12 @@ Is `AUDIO.Sequencer` deployed? Written by `.apk.scripts/smoke.py` from the modul
 
 ← [Wiki home](../README.md)
 
-**✅ PASS** — 2/2 checks, since 2026-10-30 12:51 EDT
+**✅ PASS** — 1/1 checks, since 2026-11-12 00:15 EST
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
 | pushed | [APK.softapp.AUDIO.Sequencer](https://github.com/LikeDotAudio/APK.softapp.AUDIO.Sequencer.git) | ✅ | HEAD is on origin |
-| web | [index.html](https://apk.audio/APK%3ASoftapps/AUDIO/AUDIO.Sequencer/index.html) | ✅ | HTTP 200 |
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/AUDIO/AUDIO.Sequencer`
 
-<!-- smoke:sig 00755329dc89 since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig 844990872051 since 2026-11-12 00:15 EST -->
