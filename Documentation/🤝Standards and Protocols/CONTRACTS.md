@@ -16,7 +16,7 @@ The Launch Pad walker reads this file. It is the only registration of the tile.
 
 The walker is `PODS/POD.THIN/WEB.OsApi/SRC/osapi/apps.py`. The manifest name is fixed at `WEB.OsApi/SRC/osapi/apps.py:80`.
 The function that accepts a portal `app` address is `WEB.OsApi/SRC/osapi/apps.py:113`.
-The function that puts `app` on the tile is `WEB.OsApi/SRC/osapi/apps.py:118`.
+The function that builds the tile is `WEB.OsApi/SRC/osapi/apps.py:118`; it copies `app` at `:156`.
 
 ## Address: a Sampler deep link
 * Address: `APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/sequencer`.
@@ -28,4 +28,9 @@ The function that puts `app` on the tile is `WEB.OsApi/SRC/osapi/apps.py:118`.
 ## What the panel stores
 The sequencer keeps state in `localStorage` with the prefix `mqtt_cache_`. A broker is a second writer. The song file format is `sampler.like.audio/song`.
 
+It also keeps `oaSequencerLibrary` and `oaSequencerNotation` (`AUDIO.Sampler/libControl/Sequencer/Sequencer.jsx:19`).
+
 The Sampler owns the panel contracts. Read them in [the Sampler contracts](https://github.com/LikeDotAudio/APK.softapp.AUDIO.Sampler/tree/main/Documentation).
+
+## Audit coverage
+Read: `README.md`, `display.json`. This repository holds no other first-party file outside `Documentation/`.
