@@ -7,7 +7,7 @@ You program drum patterns in steps and join patterns into a song. The tile `Sequ
 
 ![Step sequencer view of the Sampler](../%F0%9F%93%B8Shots/sequencer.png)
 
-*The Sampler on the sequencer view. No pattern is programmed yet.*
+*The Sampler on the sequencer view. There is no pattern yet.*
 
 ## Before you start
 * Use a current Chrome or Edge browser. 
